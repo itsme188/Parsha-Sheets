@@ -38,3 +38,7 @@ No individual question examples were supplied. Do not attribute a specific failu
 - Act It Out has not yet been played, but the idea is liked. Lack of use is not negative gameplay feedback.
 - Make Act It Out a standalone second page for the children. Parents should not see the page; the children act and parents guess.
 - Future layout: a parent game sheet with its answer key, plus a separate kids-only charades sheet. Print single-sided so the secret scenes can be handed over separately. Keep previous PDFs unchanged.
+
+## Revision policy - November 29, 2026
+
+Feedback must improve previous weeks as well as future ones, building a better collection for next year. Initial retrospective revision covers Toldos, Vayeitzei and Vayishlach. Original PDFs are preserved; preferred revised copies have rewritten clues, natural question labels, a compact parent answer key, and a separate secret kids-led charades page. Catch the Grown-Up is removed. Revisions have been layout-checked but are not yet play-tested.

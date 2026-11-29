@@ -4,7 +4,7 @@ A weekly Shabbos-table guessing game for children and families.
 
 ## Print
 
-For future editions, use two separate US Letter sheets, printed single-sided:
+For revised and future editions, use two separate US Letter sheets, printed single-sided:
 - Page 1: parent-hosted Who Am I game, with a compact parent answer key.
 - Page 2: standalone kids-only charades page. Give it directly to the children without the parents reading it. Children act; parents guess. Do not duplicate these prompts or their answers on the parent page.
 
@@ -12,11 +12,17 @@ Use short, readable scene cards with concrete actions and a mix of solo and two-
 
 The archived Toldos, Vayeitzei and Vayishlach PDFs retain their original double-sided format.
 
-| Shabbos | Parsha | Printable |
+| Parsha | Revised edition for reuse | Original |
 | --- | --- | --- |
-| November 14, 2026 | Toldos | [PDF](weeks/2026-11-14-toldos/Toldos_Who_Am_I.pdf) |
-| November 21, 2026 | Vayeitzei | [PDF](weeks/2026-11-21-vayeitzei/Vayeitzei_Who_Am_I.pdf) |
-| November 28, 2026 | Vayishlach | [PDF](weeks/2026-11-28-vayishlach/Vayishlach_Who_Am_I.pdf) |
+| Toldos | [Revised PDF](weeks/2026-11-14-toldos/revised/Toldos_Revised.pdf) | [Original](weeks/2026-11-14-toldos/Toldos_Who_Am_I.pdf) |
+| Vayeitzei | [Revised PDF](weeks/2026-11-21-vayeitzei/revised/Vayeitzei_Revised.pdf) | [Original](weeks/2026-11-21-vayeitzei/Vayeitzei_Who_Am_I.pdf) |
+| Vayishlach | [Revised PDF](weeks/2026-11-28-vayishlach/revised/Vayishlach_Revised.pdf) | [Original](weeks/2026-11-28-vayishlach/Vayishlach_Who_Am_I.pdf) |
+
+## Feedback and revision cycle
+
+After feedback, update both future guidance and the affected prior editions. Apply general format or gameplay lessons across earlier sheets where relevant. Keep original printed copies for comparison; place the current improved edition and editable content in each week's `revised/` directory. Record changes and distinguish revisions from play-tested improvements. Link the revised edition as the preferred version for next year. Reusable PDFs show the parsha and revision date rather than an obsolete Shabbos date.
+
+Build all revised editions with `python scripts/build_revisions.py`. Existing individual builders reproduce original editions only. Render and visually inspect every revised page before publishing.
 
 ## Editorial approach
 
@@ -45,7 +51,7 @@ Prepare every sheet in two separate passes. Do not begin by inventing riddles.
 - Check that the final clues support one fair answer, and accept reasonable equivalent answers.
 - Review the whole game for variety, fun, competition and a fair chance for both age levels. Do not equate a high correct-answer rate with insufficient difficulty.
 
-Read one clue at a time and pause. Let the child whose turn it is guess first. Easy uses short, concrete language; medium and hard add inference and detail. Keep prior printed editions unchanged and apply feedback to subsequent sheets.
+Read one clue at a time and pause. Let the child whose turn it is guess first. Easy uses short, concrete language; medium and hard add inference and detail. Keep original print editions for comparison, revise the affected previous sheets, and carry lessons into future sheets.
 
 Before rendering, retain a short content outline and a gameplay review alongside each new week's editable source.
 
