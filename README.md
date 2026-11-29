@@ -4,13 +4,18 @@ A weekly Shabbos-table guessing game for children and families.
 
 ## Print
 
-US Letter, actual size, double-sided, flip on the long edge. Each week is one sheet: 15 three-clue riddles on the front; silly mistakes, acting prompts and the parent answer key on the back.
+For future editions, use two separate US Letter sheets, printed single-sided:
+- Page 1: parent-hosted Who Am I game, with a compact parent answer key.
+- Page 2: standalone kids-only charades page. Give it directly to the children without the parents reading it. Children act; parents guess. Do not duplicate these prompts or their answers on the parent page.
+
+Use short, readable scene cards with concrete actions and a mix of solo and two-child scenes. An older reader can quietly help a younger actor. The page must work without a parent explaining the secret prompts. Omit Catch the Grown-Up: it was judged too simplistic. Keep humor in natural clues and charades.
+
+The archived Toldos, Vayeitzei and Vayishlach PDFs retain their original double-sided format.
 
 | Shabbos | Parsha | Printable |
 | --- | --- | --- |
 | November 14, 2026 | Toldos | [PDF](weeks/2026-11-14-toldos/Toldos_Who_Am_I.pdf) |
 | November 21, 2026 | Vayeitzei | [PDF](weeks/2026-11-21-vayeitzei/Vayeitzei_Who_Am_I.pdf) |
-
 | November 28, 2026 | Vayishlach | [PDF](weeks/2026-11-28-vayishlach/Vayishlach_Who_Am_I.pdf) |
 
 ## Editorial approach
@@ -29,13 +34,14 @@ Prepare every sheet in two separate passes. Do not begin by inventing riddles.
 ### Pass 2: Does this work as a game?
 
 - Build the guessing game around the selected learning content, then read each riddle aloud as a player would hear it.
-- Test clue 1 in the context of the named parsha: does it instantly identify the answer? If so, revise it unless it is a deliberate warm-up.
+- Test clue 1 in the context of the named parsha: does it instantly identify the answer? If so, revise it. Vayishlach #1 ('I had been away for a long time') failed this test in actual play even though it sounded broad in isolation. Require multiple plausible candidates within that week's parsha, not merely across the whole Torah.
 - Give opening clues several plausible possibilities without making them empty, arbitrary or misleading.
 - Each later clue must add useful information. A clue that only repeats an earlier fact or exists to fill a slot should be rewritten.
 - Preserve suspense and a satisfying deduction. Working default: clues become more revealing within a riddle; challenge can increase across rounds. The newest feedback asks for a stronger difficulty progression but does not unambiguously specify reversing the clue order.
 - Never state the answer in the final clue. Avoid first-letter hints by default.
+- Read abstract-answer clues aloud and rewrite awkward constructions such as 'You can do me.' Prefer natural descriptions of the action or situation.
 - Reject forced personification, unnatural phrasing, unsupported claims and obscure trivia used merely to make a question harder.
-- Do not force every learning point into Who Am I. Use a short sequence, catch-the-mistake, acting or discussion prompt when it fits better.
+- Do not force every learning point into Who Am I. Use a short sequence, acting or discussion prompt when it fits better.
 - Check that the final clues support one fair answer, and accept reasonable equivalent answers.
 - Review the whole game for variety, fun, competition and a fair chance for both age levels. Do not equate a high correct-answer rate with insufficient difficulty.
 
