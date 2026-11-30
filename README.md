@@ -6,9 +6,9 @@ A weekly Shabbos-table guessing game for children and families.
 
 For revised and future editions, use two separate US Letter sheets, printed single-sided:
 - Page 1: parent-hosted Who Am I game, with a compact parent answer key.
-- Page 2: standalone kids-only charades page. Give it directly to the children without the parents reading it. Children act; parents guess. Do not duplicate these prompts or their answers on the parent page.
+- Page 2: standalone kids-only acting page. Give it directly to the children without the parents reading it. Children act; parents guess. Do not duplicate these prompts, scripts or their answers on the parent page.
 
-Use short, readable scene cards with concrete actions and a mix of solo and two-child scenes. An older reader can quietly help a younger actor. The page must work without a parent explaining the secret prompts. Omit Catch the Grown-Up: it was judged too simplistic. Keep humor in natural clues and charades.
+Use three short silent charades as warm-ups, followed by one larger scene built around a central setpiece of the parsha. Give the main scene two-child casting, four or five clear action beats, optional short dialogue, and costume/prop suggestions using household items with no preparation required. Keep names out of spoken lines so parents can guess the scene and characters. Label invented or simplified dialogue as an adaptation, and record the Torah source. Allow a fully mimed version. An older reader can quietly help a younger actor; provide role-switch instructions where needed. The page must work without a parent explaining the secret prompts. Keep the whole kids' activity on its own printable page. Omit Catch the Grown-Up: it was judged too simplistic. Keep humor in natural clues and charades.
 
 The archived Toldos, Vayeitzei and Vayishlach PDFs retain their original double-sided format.
 

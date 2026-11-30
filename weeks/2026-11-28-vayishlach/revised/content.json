@@ -138,36 +138,50 @@
     "The children and flocks",
     "Beis El",
     "Shimon and Levi",
-    "Me\u2019aras Hamachpelah"
+    "Me’aras Hamachpelah"
   ],
-  "revision": "2026-11-29",
+  "revision": "2026-11-30",
   "original_shabbos": "2026-11-28",
   "charades": [
     [
       "Messengers return",
-      "One child sends messengers. The other returns, gives a worried report with gestures, and points to an approaching crowd."
-    ],
-    [
-      "Gifts go ahead",
-      "Gather imaginary animals into groups. Send each group ahead, leaving gaps between them."
+      "Return from a journey. Give a worried report using gestures. Point to a huge crowd."
     ],
     [
       "Two camps",
-      "Divide imaginary people into two groups and show how one could escape danger."
+      "Divide imaginary people into two groups. Show one group escaping danger."
     ],
     [
-      "Brothers meet again",
-      "Approach nervously, then run together and gently hug."
-    ],
-    [
-      "A gentle traveling pace",
-      "An eager traveler slows down to walk alongside a small child and tired animals."
-    ],
-    [
-      "Asking for a bracha",
-      "After an imaginary contest, signal: wait! Bow your head to receive a blessing. Do not wrestle or grab."
+      "Gifts go ahead",
+      "Send pretend animals in separate groups. Leave a big gap between each group."
     ]
   ],
   "source": "Bereishis 32:4-36:43",
-  "review": "Revised after family feedback; not yet play-tested. Known answers retained; opening clues and natural language reviewed. Catch the Grown-Up removed; standalone secret charades page added."
+  "review": "Revised after family feedback; not yet play-tested. Known answers retained; opening clues and natural language reviewed. Catch the Grown-Up removed; standalone secret charades page added. November 30: three quick silent charades plus one central two-child scene, optional adapted dialogue, role changes and household costumes. Not yet play-tested.",
+  "main_scene": {
+    "title": "The brothers meet again",
+    "roles": "A: Yaakov. B: Esav. Each child keeps the same role throughout.",
+    "costumes": "Wear different scarves or cardigans to tell the brothers apart. Props: toy animals and cushions for the family, or just pretend everything.",
+    "beats": [
+      [
+        "The approach",
+        "A puts the pretend family behind them and walks ahead. A bows seven times. B spots A from across the room."
+      ],
+      [
+        "The reunion",
+        "B hurries over; the brothers gently hug and pretend to cry. Hold the pose for a moment, then look at the family."
+      ],
+      [
+        "Meet the family",
+        "B points: \"Who is here with you?\" A: \"The children Hashem gave me.\" A introduces the pretend family with a proud smile."
+      ],
+      [
+        "Choose a pace",
+        "B: \"Let us travel together!\" A: \"The little ones and animals need to go slowly.\" B strides ahead; A takes tiny steps with the family. Freeze for the guessing!"
+      ]
+    ],
+    "source": "Bereishis 33:1-14",
+    "source_url": "https://www.chabad.org/library/bible_cdo/aid/8228/jewish/Chapter-33.htm",
+    "learning": "Recall the brothers' reunion and Yaakov choosing a pace suited to the children and animals."
+  }
 }

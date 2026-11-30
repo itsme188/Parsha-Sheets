@@ -35,12 +35,28 @@ for source in sorted((ROOT/'weeks').glob('*/revised/content.json')):
   for row in range(5):
    i=col*5+row;text('<b>'+str(i+1)+'.</b> '+escape(d['answers'][i]),36+184*col,129-row*15,172,8.2,9.5,limit=15)
  text('Source: '+d['source']+'. Answers with equivalent wording count.',36,45,540,8,10);foot('1 / 2  |  PARENT SHEET');c.showPage()
- head('SECRET CHARADES','KIDS ONLY: Keep this page hidden! Pick a scene and act it out without talking.<br/>Your parents guess. A reading partner can quietly help. Use pretend props.')
+ head('SECRET ACTING PAGE','KIDS ONLY: Keep this page hidden. Practice together; your parents guess!<br/>Quick charades are silent. The big scene can use words. Do not say the names.')
+ text('3 QUICK CHARADES  |  About 20 seconds each',36,650,540,11,14,True)
  for i,(title,prompt) in enumerate(d['charades']):
-  col=i%2;row=i//2;x=36+278*col;top=640-row*184
-  c.setStrokeGray(.7);c.roundRect(x,top-165,262,165,8)
-  text(str(i+1)+'. '+escape(title),x+12,top-14,238,13,16,True,limit=48)
-  text(escape(prompt),x+12,top-65,238,12,16,limit=88)
- text('Take turns or work together. Celebrate a good guess, then choose another scene!',36,65,540,10,13);foot('2 / 2  |  KIDS ONLY');c.save()
+  x=36+184*i
+  c.setStrokeGray(.7);c.roundRect(x,526,172,99,7)
+  text(str(i+1)+'. '+escape(title),x+9,617,154,10.5,13,True,limit=26)
+  text(escape(prompt),x+9,584,154,10.5,13,limit=52)
+ scene=d['main_scene']
+ text('THE BIG SCENE  |  About 2 minutes',36,508,540,11,14,True)
+ text(escape(scene['title']),36,485,540,18,22,True)
+ y=452
+ for label,key in [('Parts','roles'),('Costumes & props','costumes')]:
+  h=text('<b>'+label+':</b> '+escape(scene[key]),36,y,540,11,14)
+  y-=h+8
+ h=text('Say the short lines, use your own words, or mime the whole scene. A reading partner can whisper cues. No need to memorize!',36,y,540,10.5,13)
+ y-=h+14
+ for i,(title,prompt) in enumerate(scene['beats']):
+  h=text('<b>'+str(i+1)+'. '+escape(title)+'.</b> '+escape(prompt),36,y,540,11.5,15)
+  y-=h+10
+ if y<86:raise ValueError((source,'Scene runs too low',y))
+ text('Parents guess the scene and the characters. Then reveal your secret!',36,75,540,10,13,True)
+ text('Adapted dialogue, not exact Torah quotations. Scene: '+scene['source']+'.',36,53,540,8,10)
+ foot('2 / 2  |  KIDS ONLY');c.save()
  assert len(PdfReader(dest).pages)==2
  print(dest)

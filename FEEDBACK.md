@@ -42,3 +42,7 @@ No individual question examples were supplied. Do not attribute a specific failu
 ## Revision policy - November 29, 2026
 
 Feedback must improve previous weeks as well as future ones, building a better collection for next year. Initial retrospective revision covers Toldos, Vayeitzei and Vayishlach. Original PDFs are preserved; preferred revised copies have rewritten clues, natural question labels, a compact parent answer key, and a separate secret kids-led charades page. Catch the Grown-Up is removed. Revisions have been layout-checked but are not yet play-tested.
+
+## Acting-page refinement - November 30, 2026
+
+Replace the six equal charades with a few short prompts and one main scene for a central setpiece of the parsha, almost like a script, including costume suggestions. Applied retrospectively to all three revised editions: three silent warm-ups plus a two-child scene with optional dialogue, concrete actions and household costumes/props. The main scenes are the bracha (Toldos), the ladder dream (Vayeitzei), and the brothers' reunion (Vayishlach). Parents still receive no scene spoilers. Original PDFs remain unchanged. These revisions have not yet been play-tested.

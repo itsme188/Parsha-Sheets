@@ -139,34 +139,48 @@
     "Dew",
     "Charan"
   ],
-  "revision": "2026-11-29",
+  "revision": "2026-11-30",
   "original_shabbos": "2026-11-14",
   "charades": [
     [
-      "Esav wants the stew",
-      "Come home exhausted. Smell a pot of food. Point to it and show how hungry you are."
-    ],
-    [
-      "Yaakov cooks",
-      "Stir an imaginary pot, taste a little and blow on the hot spoon."
+      "The hungry brother",
+      "Smell a pot of stew. Rub your tummy and beg for a bowl."
     ],
     [
       "Digging a well",
-      "Dig hard, wipe your forehead, then celebrate finding water."
-    ],
-    [
-      "Getting ready for the bracha",
-      "One child plays Rivkah, helping Yaakov put on clothes and hairy coverings."
-    ],
-    [
-      "Yitzchak checks the hands",
-      "One child offers their hands. The other gently feels them and looks puzzled."
+      "Dig, wipe your forehead, then celebrate finding water."
     ],
     [
       "Leaving for Charan",
-      "Pack an imaginary bag, wave goodbye and begin a long journey."
+      "Pack a pretend bag, wave goodbye, and begin a long walk."
     ]
   ],
   "source": "Bereishis 25:19-28:9",
-  "review": "Revised after family feedback; not yet play-tested. Known answers retained; opening clues and natural language reviewed. Catch the Grown-Up removed; standalone secret charades page added."
+  "review": "Revised after family feedback; not yet play-tested. Known answers retained; opening clues and natural language reviewed. Catch the Grown-Up removed; standalone secret charades page added. November 30: three quick silent charades plus one central two-child scene, optional adapted dialogue, role changes and household costumes. Not yet play-tested.",
+  "main_scene": {
+    "title": "The surprising bracha",
+    "roles": "A: Yaakov. B: Rivkah first, then Yitzchak. The stronger reader can take B.",
+    "costumes": "A: a borrowed cardigan and fuzzy socks over hands. B: a scarf for Rivkah; remove it and sit in a chair for Yitzchak. Prop: an empty plate.",
+    "beats": [
+      [
+        "Get ready",
+        "B puts the cardigan and socks on A and hands over the plate. B: \"Take this meal to your father.\" A looks at the fuzzy hands, then tiptoes away."
+      ],
+      [
+        "Change roles",
+        "B removes the scarf and sits as Yitzchak, looking into the distance. A approaches: \"Father, I brought your meal.\""
+      ],
+      [
+        "A puzzling check",
+        "B: \"Come closer, my son.\" B gently feels A's covered hands, listens to A, then looks puzzled. A stands very still."
+      ],
+      [
+        "The bracha",
+        "B pretends to eat and gives a bracha: \"May Hashem give you plenty of grain and wine.\" A bows their head, then leaves. Both freeze for the guessing!"
+      ]
+    ],
+    "source": "Bereishis 27:6-29",
+    "source_url": "https://www.chabad.org/library/bible_cdo/aid/8222/jewish/Chapter-27.htm",
+    "learning": "Recall Rivkah preparing Yaakov, Yitzchak checking his hands, and Yaakov receiving the bracha."
+  }
 }

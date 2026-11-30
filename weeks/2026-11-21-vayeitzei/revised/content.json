@@ -146,34 +146,48 @@
     "https://www.chabad.org/parshah/article_cdo/aid/590033/jewish/Aliyah-Summary.htm"
   ],
   "notes": "Easy answers stay familiar. Clues progress from indirect to concrete; no answer-name giveaways.",
-  "revision": "2026-11-29",
+  "revision": "2026-11-30",
   "original_shabbos": "2026-11-21",
   "charades": [
     [
-      "The ladder dream",
-      "Lie down, close your eyes, then show steps reaching high and travelers going up and down."
+      "Moving the well stone",
+      "Roll away a huge pretend stone, then give thirsty sheep water."
     ],
     [
-      "Moving the stone",
-      "Try to push a huge imaginary stone. Finally roll it away and let animals drink."
+      "Watching the flock",
+      "Gather wandering sheep. Count them, then go back for a straggler."
     ],
     [
-      "Rachel leads her sheep",
-      "One child leads a flock; the other acts like a thirsty sheep."
-    ],
-    [
-      "A surprising morning",
-      "Act out waking up after Yaakov's wedding and realizing Lavan gave him Leah instead of Rachel."
-    ],
-    [
-      "A careful shepherd",
-      "Gather wandering sheep, check each one and lead them to water."
-    ],
-    [
-      "Reuven finds dudaim",
-      "Pick plants in a field, carry them carefully and present them to your mother."
+      "Finding dudaim",
+      "Pick plants in a field and proudly bring them to your mother."
     ]
   ],
   "source": "Bereishis 28:10-32:3",
-  "review": "Revised after family feedback; not yet play-tested. Known answers retained; opening clues and natural language reviewed. Catch the Grown-Up removed; standalone secret charades page added."
+  "review": "Revised after family feedback; not yet play-tested. Known answers retained; opening clues and natural language reviewed. Catch the Grown-Up removed; standalone secret charades page added. November 30: three quick silent charades plus one central two-child scene, optional adapted dialogue, role changes and household costumes. Not yet play-tested.",
+  "main_scene": {
+    "title": "The ladder dream",
+    "roles": "A: Yaakov. B: a malach, then the storyteller. The stronger reader can take B.",
+    "costumes": "A: a scarf over the shoulders for a traveler. B: a light-colored shawl for the malach; remove it to tell the story. Prop: a cushion for the stone.",
+    "beats": [
+      [
+        "Night falls",
+        "A walks slowly, yawns, and lies beside the cushion: \"Time to rest.\" B traces a very tall ladder in the air."
+      ],
+      [
+        "The dream",
+        "B mimes climbing up, then down, an invisible ladder. Stay on the floor! A sleeps while B repeats the journey as another malach."
+      ],
+      [
+        "The promise",
+        "B removes the shawl and speaks as storyteller: \"Hashem promised to watch over this traveler and bring him back to this land.\" A keeps sleeping."
+      ],
+      [
+        "Morning surprise",
+        "A wakes with wide eyes: \"What a holy place!\" Stand the cushion upright as a pillar and pretend to pour oil on it. Freeze for the parents to guess."
+      ]
+    ],
+    "source": "Bereishis 28:10-19",
+    "source_url": "https://www.chabad.org/library/bible_cdo/aid/8223/jewish/Chapter-28.htm",
+    "learning": "Recall the ladder, ascending and descending malachim, Hashem's promise, and Yaakov setting up the stone."
+  }
 }
