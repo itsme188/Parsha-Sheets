@@ -2,6 +2,8 @@
 
 A weekly Shabbos-table guessing game for children and families.
 
+Latest: [Vayeishev - December 5, 2026](weeks/2026-12-05-vayeishev/Vayeishev_Who_Am_I.pdf). Build with `python scripts/build_vayeishev.py`.
+
 ## Print
 
 For revised and future editions, use two separate US Letter sheets, printed single-sided:
