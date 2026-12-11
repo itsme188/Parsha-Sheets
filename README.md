@@ -2,7 +2,9 @@
 
 A weekly Shabbos-table guessing game for children and families.
 
-Latest: [Vayeishev - December 5, 2026](weeks/2026-12-05-vayeishev/Vayeishev_Who_Am_I.pdf). Build with `python scripts/build_vayeishev.py`.
+Latest: [Miketz - December 12, 2026](weeks/2026-12-12-miketz/Miketz_Who_Am_I.pdf). Build with `python scripts/build_miketz.py`.
+
+Previous: [Vayeishev - December 5, 2026](weeks/2026-12-05-vayeishev/Vayeishev_Who_Am_I.pdf). Build with `python scripts/build_vayeishev.py`.
 
 ## Print
 
