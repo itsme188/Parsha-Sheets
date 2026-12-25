@@ -1,0 +1,200 @@
+{
+  "parsha": "Vayechi",
+  "shabbos": "December 26, 2026",
+  "portion": "Bereishis 47:28–50:26",
+  "rounds": [
+    "Easy",
+    "Medium",
+    "Hard"
+  ],
+  "riddles": [
+    [
+      "What animal am I?",
+      "Lion",
+      "49:9, 27",
+      "I have four paws and sharp teeth.",
+      "In a bracha, I crouch down. Who dares wake me?",
+      "Yehudah’s animal has a mane. Give me your best roar!"
+    ],
+    [
+      "Who am I?",
+      "Yosef",
+      "47:29-31; 48:1, 9; 50:5-7",
+      "I made a promise about a trip.",
+      "I took my two sons to visit my sick father.",
+      "My boys are Menashe and Ephraim."
+    ],
+    [
+      "Which land?",
+      "Egypt / Mitzrayim",
+      "47:28; 48:5; 50:4-6, 22",
+      "Yaakov lived here for part of his life.",
+      "Yosef’s sons were born here.",
+      "The king of this land was called Pharaoh."
+    ],
+    [
+      "Who am I?",
+      "Yaakov / Yisrael",
+      "48:10-11; 49:1, 28; 50:23",
+      "I lived to see my grandchildren.",
+      "I once thought I’d never see Yosef again.",
+      "I gathered my twelve sons to give them brachos."
+    ],
+    [
+      "What did they need?",
+      "Food / support",
+      "50:19-21",
+      "It was a promise to a whole family.",
+      "Yosef would see to it that even the little ones had enough.",
+      "What goes on the table when everyone is hungry?"
+    ],
+    [
+      "Who am I?",
+      "Menashe",
+      "48:13-19",
+      "I stood beside my brother.",
+      "Our father put me near our grandfather’s right hand.",
+      "I’m Yosef’s older son."
+    ],
+    [
+      "Which animal?",
+      "Snake",
+      "49:16-17",
+      "Look for me on a path.",
+      "In Dan’s bracha I bite a horse’s heels.",
+      "I have no legs, but I can make a rider fall. Hiss!"
+    ],
+    [
+      "Which place?",
+      "Me’aras Hamachpelah",
+      "49:29-32; 50:13",
+      "A family returned here to keep a promise.",
+      "Avraham had bought this place in Canaan.",
+      "In which cave was Yaakov buried beside Leah?"
+    ],
+    [
+      "What did they fear?",
+      "Yosef might get even",
+      "50:15-21",
+      "The brothers sent a message before going in person.",
+      "Now that Yaakov was gone, they asked Yosef to forgive them.",
+      "How might he treat the men who had sold him?"
+    ],
+    [
+      "Who am I?",
+      "Ephraim",
+      "48:14, 17-20",
+      "My father thought something was wrong.",
+      "My grandfather said he knew what he was doing.",
+      "Yaakov named me before my older brother Menashe."
+    ],
+    [
+      "What are they?",
+      "Ships / boats",
+      "49:13",
+      "They carry people or goods.",
+      "Zevulun would live near a place where they stop.",
+      "A harbor is their parking lot. They float!"
+    ],
+    [
+      "How many years?",
+      "17 years",
+      "47:9, 28",
+      "Yaakov spent these years far from Canaan.",
+      "They were his last years, near Yosef.",
+      "He arrived at 130 and lived to 147. How long was that?"
+    ],
+    [
+      "What changed?",
+      "Counted as Yaakov’s sons",
+      "48:5-6",
+      "Two brothers gained a new place in the family.",
+      "Yaakov compared them to Reuven and Shimon.",
+      "Would he count Yosef’s boys as sons or grandsons?"
+    ],
+    [
+      "What would they take?",
+      "Yosef’s bones / remains",
+      "50:24-26",
+      "One last request involved a long trip.",
+      "Yosef knew he wouldn’t live to see the family leave Egypt.",
+      "What did he ask them to take with them when they left?"
+    ],
+    [
+      "What good came of it?",
+      "He fed people / saved lives",
+      "50:19-21; 45:4-8",
+      "The story began with a cruel choice.",
+      "The brothers sold Yosef. He ended up in charge of food.",
+      "How did Hashem use that to help hungry families?"
+    ]
+  ],
+  "silly": "A lion, a wolf and a snake are trying to whisper “Good Shabbos” without waking a baby. Pick one. Can the others guess who’s whispering?",
+  "charades": [
+    [
+      "Too heavy!",
+      "Be a strong donkey. Take one more pretend sack, wobble, then fold your legs for a rest.",
+      "49:14-15"
+    ],
+    [
+      "At the harbor",
+      "Be a ship rocking on the waves. Pull into port and toss a pretend rope to the dock.",
+      "49:13"
+    ],
+    [
+      "A wolf at dawn",
+      "Stretch, sniff the air and gobble up breakfast. By evening, share your catch with the pack.",
+      "49:27"
+    ]
+  ],
+  "scene": {
+    "title": "Wait! The other way!",
+    "source": "Bereishis 48:9–20",
+    "parts": [
+      [
+        "A",
+        "Yosef",
+        "Wear a scarf over one shoulder. Bring your two boys to their grandfather. Watch his hands!"
+      ],
+      [
+        "B",
+        "Yaakov",
+        "Wrap a blanket around your shoulders. Sit at a table. You have a surprise planned."
+      ]
+    ],
+    "props": "Use a big toy for Menashe, the older son, and a small toy for Ephraim, the younger one. A stands across the table from B. Two rolled socks work too.",
+    "beats": [
+      [
+        "The visit",
+        "A",
+        "Father, these are my two boys.",
+        "A holds up both toys. B opens both arms wide and gives the toys a big hug."
+      ],
+      [
+        "Line them up",
+        "B",
+        "Bring them close for a bracha.",
+        "B holds up his right hand. A sets the BIG toy by that hand and the SMALL toy by B’s left hand."
+      ],
+      [
+        "The twist",
+        "B",
+        "May you both be blessed.",
+        "B crosses both arms and rests the RIGHT hand on the SMALL toy and the LEFT hand on the BIG one. A looks twice."
+      ],
+      [
+        "A second look",
+        "A",
+        "But Father, this one is older!",
+        "A points to the big toy and tries to guide B’s right hand toward it. B gently shakes his head."
+      ],
+      [
+        "The answer",
+        "B",
+        "I know, my son. I know.",
+        "Keep your hands crossed. Say, “You’ll both be great.” A smiles. Freeze so everyone can see the two hands!"
+      ]
+    ],
+    "finish": "Can the grown-ups name all four characters and spot where the right hand landed?"
+  }
+}
